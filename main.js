@@ -1,1 +1,1 @@
-console.log("Hello, Sofiia web2025-1")
+console.log("Hello, Sofiia web2025-1!")
